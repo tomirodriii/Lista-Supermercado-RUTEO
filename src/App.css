@@ -1,0 +1,161 @@
+/* ===== Estilo general ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff3e0;
+}
+
+/* ===== Títulos ===== */
+h1, h2, h3 {
+  color: #ff8000; /* Naranja flúor */
+  text-shadow: 0 0 10px #ff8000, 0 0 25px #ff8000;
+  letter-spacing: 1px;
+}
+
+/* ===== Página principal ===== */
+#saludo {
+  text-align: center;
+  padding: 2rem;
+  background-color: #0a0a0a;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255, 128, 0, 0.3);
+  max-width: 700px;
+  margin: 2rem auto;
+}
+
+#titulo {
+  font-size: 2.3rem;
+  margin-bottom: 0.5rem;
+}
+
+#subtitulo {
+  font-size: 1.1rem;
+  color: #ffd9b3;
+  margin-bottom: 2rem;
+}
+
+/* ===== Navegación ===== */
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.links a {
+  color: #ff8000;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.links a:hover {
+  text-shadow: 0 0 10px #ff8000;
+  border-bottom: 2px solid #ff8000;
+}
+
+/* ===== Formulario ===== */
+form {
+  background-color: #0d0d0d;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 0 20px rgba(255, 128, 0, 0.3);
+  max-width: 400px;
+  margin: 1rem auto;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #fff3e0;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 2px solid #ff8000;
+  background-color: #1a1a1a;
+  color: #fff3e0;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  box-shadow: 0 0 10px #ff8000;
+  border-color: #ff8000;
+}
+
+/* ===== Botones ===== */
+button {
+  background-color: #ff8000;
+  color: #000;
+  border: none;
+  font-weight: bold;
+  padding: 0.8rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 128, 0, 0.4);
+  width: 100%;
+}
+
+button:hover {
+  background-color: #ff9933;
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 128, 0, 0.6);
+}
+
+/* ===== Productos ===== */
+#Producto {
+  background-color: #111;
+  border: 2px solid #ff8000;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 400px;
+  box-shadow: 0 0 15px rgba(255, 128, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+#Producto:hover {
+  box-shadow: 0 0 30px rgba(255, 128, 0, 0.5);
+  transform: scale(1.02);
+}
+
+#Producto p {
+  margin: 0.3rem 0;
+  color: #fff3e0;
+  font-size: 1rem;
+}
+
+/* ===== Total ===== */
+.total {
+  text-align: center;
+  margin-top: 2rem;
+  color: #ff8000;
+  font-weight: bold;
+  text-shadow: 0 0 10px #ff8000, 0 0 20px #ff8000;
+}
+
+/* ===== Scroll y animaciones ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #ff8000;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ff9933;
+}
